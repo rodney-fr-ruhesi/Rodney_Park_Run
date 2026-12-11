@@ -1,4 +1,4 @@
-# Load raw data from Excel file into a data frame
+# Load raw data from Excel file into a data frame - new
 run_data <- import("/Users/rodneyruhesi/Documents /Fitness/park_run_data/Park run data .xlsx")
 
 # Clean and reshape the raw data into an analysis-ready format

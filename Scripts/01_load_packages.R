@@ -3,7 +3,7 @@ if(!require(pacman)) install.packages("pacman")
 
 pacman::p_load(
   
-  # learning R
+  # learning R 
   ############
   learnr,   # interactive tutorials in RStudio Tutorial pane
   swirl,    # interactive tutorials in R console

@@ -1,4 +1,4 @@
-# Plots 
+# Plots - new
 
 finish_times_plot <- 
   ggplot(data = run_data_clean |> 
